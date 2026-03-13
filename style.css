@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+* {
+    font-family: "Roboto", sans-serif;
+}
+.style_font {
+    font-family: "Bebas Neue", sans-serif
+}
+
+.navbar li {
+    cursor: pointer;
+}
